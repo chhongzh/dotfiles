@@ -1,0 +1,128 @@
+{
+  // 二次确认相关
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  // 语言默认相关
+  "[vue]": {
+    "editor.defaultFormatter": "Vue.volar"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[dockerfile]": {
+    "editor.defaultFormatter": "ms-azuretools.vscode-containers"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "vscode.css-language-features"
+  },
+  // Javascript 相关
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  // Editor
+  "workbench.editor.showTabs": "single",
+  "editor.fontSize": 13,
+  "editor.mouseWheelZoom": true,
+  "editor.hover.delay": 150,
+  "editor.formatOnSave": true,
+  "editor.fontFamily": "Fira Code, Monaco, 'Courier New', monospace",
+  "editor.stickyScroll.enabled": true,
+  "diffEditor.maxComputationTime": 0,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "workbench.editor.editorActionsLocation": "hidden",
+  "editor.minimap.enabled": false,
+  // Sidebar
+  "material-icon-theme.hidesExplorerArrows": true,
+  "workbench.sideBar.location": "right",
+  "window.titleBarStyle": "native",
+  // Window 相关
+  "window.zoomLevel": 2,
+  "workbench.startupEditor": "none",
+  // Typescript 相关
+  "typescript.inlayHints.parameterNames.enabled": "all",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  // Vue 相关
+  "vue.autoInsert.dotValue": true,
+  // Go 相关
+  "go.toolsManagement.autoUpdate": true,
+  "go.inlayHints.compositeLiteralFields": true,
+  "go.inlayHints.compositeLiteralTypes": true,
+  "go.inlayHints.functionTypeParameters": true,
+  "go.inlayHints.parameterNames": true,
+  "go.inlayHints.rangeVariableTypes": true,
+  // 光标相关
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.colorCustomizations": {
+    "editorCursor.background": "#FFC0CB",
+    "editorCursor.foreground": "#FFC0CB"
+  },
+  "editor.cursorBlinking": "solid",
+  "editor.cursorStyle": "block",
+  // Git 相关
+  "git.confirmSync": false,
+  "git.closeDiffOnOperation": true,
+  "git.ignoreRebaseWarning": true,
+  // Terminal
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.suggest.enabled": true,
+  // Remote 开发
+  "remote.autoForwardPorts": false,
+  // 其他配置
+  "security.workspace.trust.untrustedFiles": "open",
+  "files.exclude": {
+    // 忽略 pyc
+    "**/__pycache__": true,
+    "**/*.uid": true,
+    "**/*.import": true
+  },
+  "files.associations": {
+    "*.lock": "json"
+  },
+  "debug.console.fontSize": 13,
+  "terminal.integrated.fontSize": 13,
+  "emmet.triggerExpansionOnTab": true,
+  "containers.containerClient": "com.microsoft.visualstudio.containers.docker",
+  "workbench.iconTheme": "material-icon-theme",
+  "chat.commandCenter.enabled": false,
+  "accessibility.verbosity.inlineChat": false,
+  "inlineChat.holdToSpeech": false,
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "files.watcherExclude": {
+    "**/node_modules/*/**": true
+  },
+  "editor.smoothScrolling": true,
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "go.diagnostic.vulncheck": "Imports",
+  "workbench.activityBar.location": "bottom",
+  "window.customTitleBarVisibility": "never",
+  "go.lintTool": "revive",
+  "python.analysis.typeCheckingMode": "standard",
+  "workbench.settings.showAISearchToggle": false,
+  "chat.disableAIFeatures": true,
+  "clangd.fallbackFlags": [
+    "-std=c++23"
+  ],
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "cph.general.defaultLanguage": "cpp",
+  "cph.language.cpp.Args": "-std=c++23",
+  "cph.language.cpp.Command": "c++",
+  "cph.general.ignoreSTDERROR": true,
+  "security.promptForLocalFileProtocolHandling": false,
+  "workbench.browser.openLocalhostLinks": false,
+  "dart.openDevTools": "flutter",
+  "dart.flutterCreatePlatforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "C_Cpp.intelliSenseEngine": "disabled"
+}
